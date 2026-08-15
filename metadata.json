@@ -1,0 +1,8 @@
+{
+  "name": "Remix Cash Stage",
+  "description": "High-stakes rap battle arena, multitrack studio DAW, collaboration hub, and CSB wallet economy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
